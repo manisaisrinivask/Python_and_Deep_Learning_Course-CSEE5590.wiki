@@ -1,6 +1,6 @@
 # Welcome to the Python_and_Deep_Learning_Course-CSEE5590 Lab-1 submission
                                                                              By: Mani Sai Srinivas, Kandukuri
-                                                                             class-id: 20
+                                                                             Class-id: 20
 
 This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc. All of the code is commented for understanding. Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
 
