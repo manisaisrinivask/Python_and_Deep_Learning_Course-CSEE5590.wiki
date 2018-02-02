@@ -1,1 +1,68 @@
-Welcome to the Python_and_Deep_Learning_Course-CSEE5590 wiki!
+# Welcome to the Python_and_Deep_Learning_Course-CSEE5590 Lab-1 submission
+                                                                             By: Mani Sai Srinivas, Kandukuri
+                                                                             class-id: 20
+
+This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc. All of the code is commented for understanding. Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
+
+## Task-1
+The task is to evaluate password. The user input was taken and tested. Here regular expression operations module was imported and each criteria was solved using if and elif statements in python.
+
+Here is the screenshot of the code:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr1_inp.JPG)
+
+Output:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr1_out.JPG)
+
+
+## Task-2
+
+The task is to take a sentence and find the middle, longest words and also reverse all the words in the sentence.
+A list was created and the half way was found. then using range operator middle word was found. 
+Using max operator the maximum length was found.
+[::-1] was used to reverse the words and appended to a new list.
+
+This is a screenshot of the code:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr2_inp.JPG)
+
+Output:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr2_out.JPG)
+
+## Task-3
+
+Task is to find triplets whose sum is zero. Here itertools was used and we took advantage of itertools.permutations here
+
+Here is screenshot for the code:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr3_inp.JPG)
+
+
+Output:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr3_out.JPG)
+
+## Task-4
+
+Find common students in "web applications" and "python" course. Loops were used to find if there are common students in both the courses taking advantage of the list structure.
+
+Screenshot of the code:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr4_inp.JPG)
+
+Output:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr4_out.JPG)
+
+
+## References: https://stackoverflow.com/
+
+
+
+
+
+
+
+
