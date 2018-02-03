@@ -2,7 +2,18 @@
                                                                              By: Mani Sai Srinivas, Kandukuri
                                                                              Class-id: 20
 
-This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc. All of the code is commented for understanding. Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
+## Objective
+This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc. All of the code is commented for understanding. 
+
+## Features
+
+All of the code is commented for understanding. 
+Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
+
+## Configuration
+
+- Python 2.7
+- Jupyter Notebook
 
 ## Task-1
 The task is to evaluate password. The user input was taken and tested. Here regular expression operations module was imported and each criteria was solved using if and elif statements in python.
