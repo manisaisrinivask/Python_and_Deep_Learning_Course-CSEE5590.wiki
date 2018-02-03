@@ -5,7 +5,6 @@
 ## Objective
 This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc.
 
-## Features
 
 All of the code is commented for understanding. 
 Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
