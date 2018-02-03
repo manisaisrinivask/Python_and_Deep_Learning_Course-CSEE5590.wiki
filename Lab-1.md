@@ -3,7 +3,7 @@
                                                                              Class-id: 20
 
 ## Objective
-This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc. All of the code is commented for understanding. 
+This lab mainly consists of basics in python like strings,loops, Conditional Statements, Lists etc.
 
 ## Features
 
@@ -67,6 +67,9 @@ Output:
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr4_out.JPG)
 
+## Limitations:
+- This was all done in for static environment but not for real time usage
+- Web application for the first task was not created, So database was not deployed and could have been done. 
 
 ## References: https://stackoverflow.com/
 
