@@ -120,6 +120,11 @@ Screenshot of the code(Input and Output):
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-2/Documentation/images/pr3-2.JPG)
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-2/Documentation/images/pr3-3.JPG)
 
+Output:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-2/Documentation/images/pr3-out.JPG)
+
+
 Code Snippet:
 
         '''
