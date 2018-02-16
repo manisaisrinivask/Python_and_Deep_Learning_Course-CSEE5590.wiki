@@ -5,7 +5,7 @@
 ## Objective
 This lab mainly consists of learning Python Objective-Oriented Programming. 
 
-First, second, fourth were done in jupyter notebook(both .py and .ipnyb format was exported) and third was done in PyCharm.
+First, second, fourth were done in "One" jupyter notebook(both .py and .ipnyb format was exported) and third was done in PyCharm.
 
 All of the code is commented for understanding. 
 Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab-2/code)
