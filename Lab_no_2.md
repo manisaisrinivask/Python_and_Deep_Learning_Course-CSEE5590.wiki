@@ -56,12 +56,8 @@ This is a screenshot of the code(both input and output):
 
 Code Snippet:
 
-creating
-        a
-        contact
-        list
-        with list
-            inp = [{"name": 'c', "number": 3333333333, "email": "c@gmail.com"},
+
+        inp = [{"name": 'c', "number": 3333333333, "email": "c@gmail.com"},
                    {"name": "a", "number": 1111111111, "email": "a@gmail.com"},
                    {"name": "b", "number": 2222222222, "email": "b@gmail.com"},
                    {"name": "d", "number": 4444444444, "email": "d@gmail.com"}]
