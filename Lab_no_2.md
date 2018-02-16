@@ -14,6 +14,7 @@ Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Lea
 
 - Python 2.7
 - Jupyter Notebook
+- PyCharm
 
 ## Task-1
 
