@@ -42,15 +42,13 @@ Output:
 The output was java and python as they are in range
 
 ## Task-2
-With any given number n,  
-In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the 
-following: 
+With any given number n, In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: 
 a)Display contact by name 
 b)Display contact by number 
 c)Edit contact by name 
 d)Exit 
 
-This is a screenshot of the code(both input and output)
+This is a screenshot of the code(both input and output):
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-2/Documentation/images/pr2-1.JPG)
 
