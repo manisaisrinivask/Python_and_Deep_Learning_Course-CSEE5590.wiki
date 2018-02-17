@@ -126,23 +126,24 @@ Output:
 
 
 Code Snippet:
-
         '''
-        - there is a bank class with name address,zipcode
-        - there is a customer class too which inherits from bank class. has balance, withdraw and deposit fuctions
-            and private data menber
-        - there is a joint account class which inherits from both bank and customer class which has names of both the holders
+        - there is a bank class with name address,zipcode and has a private data member
+        - there is a customer class too which inherits from bank class. has balance, withdraw and deposit functions
+        - there is a joint account class which inherits from both bank and customer class which has names of both the      holders
            and also all other functions
-        - there is a complaint filing machine for filing complaints regarding displutes and gives an reuest number
-        - there is  a credit card class which inherits from customer class and has credit limit. there is also method averrding
+        - there is a complaint filing machine for filing complaints regarding disputes and gives an request number
+        - there is  a credit card class which inherits from customer class and has credit limit. there is also method    overloaing
            here
         '''
         class Bank(object):
+            __name_of_bank = "Bank of xyz"  # Private Data Member
+        
         
             def __init__(self,name,address,zip):            #construcor
                 self.name=name
                 self.address=address
                 self.zip=zip
+                print "Bank name: ", Bank.__name_of_bank  # displays school members
         
             # getters
             def getname(self):
@@ -152,7 +153,7 @@ Code Snippet:
                 print self.name + " and is located at: " +self.address +" ,"+ str(self.zip)
         
         class Customer(Bank):                                    # Inheriting from bank class
-            c_count=0                                            # Private data member
+            c_count=0
             def __init__(self,name,address,zip,balance):
                 Bank.__init__(self,name,address,zip)
                 self.balance=balance
@@ -231,7 +232,7 @@ Code Snippet:
         c=Credit_Card(3000,"mani","xxx,Kansas City,MO",64110)
         c.withdraw(3100)
         
-
+       
 ## Task-4
 Using Numpy create random vector of size 15 having only Integers in the range 0 -20. Write a program to find the most frequent item/value in the vector list.
 
