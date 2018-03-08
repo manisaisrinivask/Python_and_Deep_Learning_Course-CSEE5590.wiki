@@ -71,11 +71,17 @@ This is a screenshot of the code:
 This code is for linear kernel:
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_linear.JPG)
+
+-------------------------------
+
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_linear_2.JPG)
 
 This code is for rbf kernel:
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2.JPG)
+
+-----------------------------------
+
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_1.JPG)
 
 Code Snippet:
@@ -157,46 +163,102 @@ For RBF kernel:
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out2_rdf.JPG)
 
+Explanation:
+
+If we take linear kernel we see that a data set in the training set which was supposed to be in the green area was on the red area. Because it is a linear curve the maximum margin hyperplane is a straight line and tries to cover the maximum area but not all. But in rbf we can have a curved line we can see that every data point is correctly classified.
+Using rbf is better for my data set. if the data set was around 200 items the difference could be correctly known.
+
 
 ## Task-3
 
-Task is to find triplets whose sum is zero. Here itertools was used and we took advantage of itertools.combinatins here
+Take an Input file. Use the simple approach below to summarize a text file
+
+This was done on jupyter notebook using python 3.
+
+Click [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Code/NLP/sample_file.txt) to go to the text file
 
 Here is screenshot for the code:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr3_inp.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/pr3_inp_1.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp3_2.JPG)
 
 Code Snippet:
-  
-    '''import itertools'''
-    from itertools import combinations
-    '''creating two lists'''
-    lst_permu=[]
-    ans_lst=[]
-    
-    '''fuction which returns triplets, if any'''
-    def triplets(lst):
-        '''creating a list of tuples in combinations of three'''
-        lst_permu=list(combinations(lst,3))
-        for ele in lst_permu:
-            sum=0
-            for num in ele:
-                sum=sum+num
-            '''checking if sum of each element in tuple is zero'''
-            if sum==0:
-                ans_lst.append(ele)
-                
-        return ans_lst
-    
-    '''giving input'''
-    print triplets([1,3,6,2,-1,2,8,-2,9])   
+
+        # importing libraries
+        import re, collections
+        from nltk.tokenize import word_tokenize, wordpunct_tokenize, sent_tokenize
+        from nltk.stem import SnowballStemmer, WordNetLemmatizer
+        from nltk.tag import pos_tag
+        import sys
+        import nltk
+        
+        # Reading the Text file
+        with open('sample_file.txt', 'r') as f:
+            File_read = f.read()
+        
+        
+        def tokens(text):
+            # Get all words from the corpus
+            return re.findall('[a-z]+', text.lower())
+        
+        
+        Words = tokens(File_read)
+        
+        # Implementation of the Lemmatization
+        lemmatizer = WordNetLemmatizer()
+        LemmatizedWords = [lemmatizer.lemmatize(word) for word in Words]
+        print (LemmatizedWords)
+        
+        print ("\n------------------------------------------------")
+        
+        # printing bi-grams
+        bigrm = list(nltk.bigrams(Words))
+        print("the bigrams are: ")
+        print (bigrm)
+        
+        # Calculating the word frequency
+        WordCount = collections.Counter(bigrm)
+        
+        Top5Words = WordCount.most_common(5)
+        
+        TopWords = [word for (word, freq) in Top5Words]
+        
+        print ('\n Top 5 bigrams with high frequency of occurrence: \n', str(TopWords))
+        # Implementing the word and sentence tokenization to extract the words in a sentence
+        
+        Sentence = sent_tokenize(File_read)
+        
+        print ('\nThe Sentences in the File are: \n', Sentence)
+        
+        # Sentences with the Top5Words
+        lst = []
+        for s in Sentence:
+            Words = tokens(s)
+            bigrm = list(nltk.bigrams(Words))
+            for b in bigrm:
+                if str(b) in str(TopWords):
+                    lst.append(s)
+                    break
+        print ("===============================================")
+        print ("These are the sentences with top bigrams: ")
+        print (lst)
+        print("=====================")
+        # Summary of the text
+        print ("The summary is:")
+        print(" ".join(lst))
 
 
 
 
 Output:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr3_out.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out3_1.JPG)
+--------------------
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_3_2.JPG)
+-----------------------
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_3_3.JPG)
+--------------------
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_3_4.JPG)
 
 ## Task-4
 
