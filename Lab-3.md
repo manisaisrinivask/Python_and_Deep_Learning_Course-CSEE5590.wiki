@@ -74,6 +74,8 @@ We can see the output executed and the tested and predicted values were same. So
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out1_2.JPG)
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_1.JPG)
 
+We can wee that y_test and y_pred are same which means our model is working correctly.
+
 Difference between logistic regression and Linear Discriminant Analysis:
 
 From the n independent variables of dataset, LDA extracts p<=n new independent
