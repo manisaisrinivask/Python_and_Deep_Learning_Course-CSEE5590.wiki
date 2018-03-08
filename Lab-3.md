@@ -145,38 +145,22 @@ Output:
 
 ## Task-4
 
-Find common students in "web applications" and "python" course. Loops were used to find if there are common students in both the courses taking advantage of the list structure.
+Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.
 
-Screenshot of the code:
+Answer:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr4_inp.JPG)
+The k nearest neighbor algorithm does the following steps generally
+- Choose the number of k neighbors
+- Take the kth nearest neighbor of the new data point, according to some distance(say Euclidean distance)
+- Among these k neighbors, count the number of data points in each category
+- Assign the new data point to the category where you counted the most neighbors
 
-Code Snippet:
+So we can see that if k is more then more comparisons are made to the new data point which will result in more accurate 
+placing of the data points in the category. Suppose we have two categories and we need to place a data point(d) in any of these two categories.  if k in 1 then we are making only one comparison to the nearest node to d and we assign it vaguely to that category(say category 1). If k is large like 60 and if category 2 has 40 neighbors and category 1 has 20 neighbors then we need to put d in category 2 which is more correct than using k as 1. So, k as 1 is not a good idea.
+k=5 is generraly taken for solving problems. When K is small we are restricting the region of a given prediction and forcing our classifier to be more blind to the overall distribution and has high variance. Larger values of K will have smoother decision boundaries and lower variance but increased bias.
 
-    cmn_stu=[]
-    not_cmn=[]
-    '''py-python students ; web-web applications students'''
-    def common_stu(py,web):
-        for stu in py:
-            '''checking for common students'''
-            if stu in web:
-                cmn_stu.append(stu)
-           else:
-            not_cmn.append(stu)
-    '''checking for remaning students in web applications class'''
-        for stu in web:
-            if stu not in cmn_stu:
-                not_cmn.append(stu)
-        print "students common in both classes are: " + str(cmn_stu)
-        print "students not common in both classes are: " +str(not_cmn)
-
-    '''input'''
-    common_stu(['rahul','sachin','dhoni','gavaskar'],['rahul','saurav','shewag','kapil','dhoni'])
-            
-
-Output:
-
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr4_out.JPG)
+The K in KNN is a hyperparameter that we must pick acc to the dataset. K is controlling the shape of the decision 
+boundary.
 
 ## Limitations:
 - Many modules were imported here, but the programs can be done without importing modules too.
