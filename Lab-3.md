@@ -155,7 +155,7 @@ The k nearest neighbor algorithm does the following steps generally
 - Among these k neighbors, count the number of data points in each category
 - Assign the new data point to the category where you counted the most neighbors
 
-So we can see that if k is more then more comparisons are made to the new data point which will result in more accurate 
+Based on the above steps, we can see that if k is more then more comparisons are made to the new data point which will result in more accurate 
 placing of the data points in the category. Suppose we have two categories and we need to place a data point(d) in any of these two categories.  if k in 1 then we are making only one comparison to the nearest node to d and we assign it vaguely to that category(say category 1). If k is large like 60 and if category 2 has 40 neighbors and category 1 has 20 neighbors then we need to put d in category 2 which is more correct than using k as 1. So, k as 1 is not a good idea.
 k=5 is generraly taken for solving problems. When K is small we are restricting the region of a given prediction and forcing our classifier to be more blind to the overall distribution and has high variance. Larger values of K will have smoother decision boundaries and lower variance but increased bias.
 
