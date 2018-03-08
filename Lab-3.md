@@ -23,7 +23,7 @@ All of the code is commented for understanding.
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using 
 your imagination with Linear Discriminant Analysis.
 
-The dataset can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Code/LDA/Wine.csv) . There is a wine shop owner who classified customers into 2 segments. He has total 23 types of wines. He knows the composition of these wines too. He wants to know if a customer comes what can be recommended to him and also wants us to cluster them.
+The dataset can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Code/LDA/Wine.csv) . There is a wine shop owner who classified customers into 2 segments. He has total 23 types of wines. He knows the composition of these wines too. He wants to know if a customer comes what can be recommended to him and also wants us to cluster them. We have training data where we train the algorithm and we apply algorithm on test data( I took 20% as train data). We also predict the values and we find that the predicted values and the actual output is same.
 
 Here is the screenshot of the code:
 
