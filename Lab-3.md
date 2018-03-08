@@ -6,13 +6,11 @@
 
 This lab consists applying some Machine Learning Algorithms to datasets and check on their performance. Also summarizing text using Natural Language Processing is done.
 
-The first and second problems were done in spyder and the third on Jupyter notebook. The explanation is done in comments of 
-the code
+The first and second problems were done in spyder and the third on Jupyter notebook. 
 
 The code for every problem can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab-3/Code)
 
 All of the code is commented for understanding. 
-Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
 
 ## Configuration
 
