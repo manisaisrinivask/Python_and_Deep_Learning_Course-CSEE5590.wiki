@@ -6,7 +6,8 @@
 
 This lab consists applying some Machine Learning Algorithms to datasets and check on their performance. Also summarizing text using Natural Language Processing is done.
 
-The first and second problems were done in spyder and the third on Jupyter notebook.
+The first and second problems were done in spyder and the third on Jupyter notebook. The explanation is done in comments of 
+the code
 
 All of the code is commented for understanding. 
 Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/lab1/code)
@@ -61,47 +62,101 @@ While  LR  had no assumption  on  the  distribution  of  the  explanatory  data,
 
 
 ## Task-2
+Implement Support Vector Machine classification
 
-The task is to take a sentence and find the middle, longest words and also reverse all the words in the sentence.
-A list was created and the half way was found. then using range operator middle word was found. 
-Using max operator the maximum length was found.
-[::-1] was used to reverse the words and appended to a new list.
+The data set taken is [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Code/SVM/Social_Network_Ads.csv)
 
 This is a screenshot of the code:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr2_inp.JPG)
+This code is for linear kernel:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_linear.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_linear_2.JPG)
+
+This code is for rbf kernel:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp2_1.JPG)
 
 Code Snippet:
 
-    usr_inp=raw_input("enter a sentence: ")
-    usr_inp=usr_inp.split()
-
-    `usr_inp=raw_input("enter a sentence: ")
-    usr_inp=usr_inp.split()
-
-    """calculating the half of length"""
-     half_len=len(usr_inp)/2
-    """the words from mddle are taken"""
-    for word in range(half_len-1,half_len+1):
-        print "the middle words are: " +usr_inp[word]
-
-    """max with key as length"""
-    max_word=max(usr_inp,key=len)
-    print "this is the maximum length word: " +max_word
-
-    """reversing every word in a sentence"""
-    rev_inp=[]
-    for word in usr_inp:
-        """using slice to reverse and appending to a new lisr"""
-         new_word=word[::-1]
-         rev_inp.append(new_word)
-    """joining back the list to get a new string"""
-    print " ".join(rev_inp)`
+        # Support Vector Machine (SVM)
+        
+        # Importing the libraries
+        import numpy as np
+        import matplotlib.pyplot as plt
+        import pandas as pd
+        
+        # Importing the dataset
+        dataset = pd.read_csv('Social_Network_Ads.csv')
+        X = dataset.iloc[:, [2, 3]].values
+        y = dataset.iloc[:, 4].values
+        
+        # Splitting the dataset into the Training set and Test set
+        from sklearn.cross_validation import train_test_split
+        X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.25, random_state = 0)
+        
+        # Feature Scaling
+        from sklearn.preprocessing import StandardScaler
+        sc = StandardScaler()
+        X_train = sc.fit_transform(X_train)
+        X_test = sc.transform(X_test)
+        
+        # Fitting SVM to the Training set
+        from sklearn.svm import SVC
+        classifier = SVC(kernel = 'rbf', random_state = 0)
+        classifier.fit(X_train, y_train)
+        
+        # Predicting the Test set results
+        y_pred = classifier.predict(X_test)
+        
+        # Visualising the Training set results
+        from matplotlib.colors import ListedColormap
+        X_set, y_set = X_train, y_train
+        X1, X2 = np.meshgrid(np.arange(start = X_set[:, 0].min() - 1, stop = X_set[:, 0].max() + 1, step = 0.01),
+                             np.arange(start = X_set[:, 1].min() - 1, stop = X_set[:, 1].max() + 1, step = 0.01))
+        plt.contourf(X1, X2, classifier.predict(np.array([X1.ravel(), X2.ravel()]).T).reshape(X1.shape),
+                     alpha = 0.75, cmap = ListedColormap(('red', 'green')))
+        plt.xlim(X1.min(), X1.max())
+        plt.ylim(X2.min(), X2.max())
+        for i, j in enumerate(np.unique(y_set)):
+            plt.scatter(X_set[y_set == j, 0], X_set[y_set == j, 1],
+                        c = ListedColormap(('red', 'green'))(i), label = j)
+        plt.title('SVM (Training set)')
+        plt.xlabel('Age')
+        plt.ylabel('Estimated Salary')
+        plt.legend()
+        plt.show()
+        
+        # Visualising the Test set results
+        from matplotlib.colors import ListedColormap
+        X_set, y_set = X_test, y_test
+        X1, X2 = np.meshgrid(np.arange(start = X_set[:, 0].min() - 1, stop = X_set[:, 0].max() + 1, step = 0.01),
+                             np.arange(start = X_set[:, 1].min() - 1, stop = X_set[:, 1].max() + 1, step = 0.01))
+        plt.contourf(X1, X2, classifier.predict(np.array([X1.ravel(), X2.ravel()]).T).reshape(X1.shape),
+                     alpha = 0.75, cmap = ListedColormap(('red', 'green')))
+        plt.xlim(X1.min(), X1.max())
+        plt.ylim(X2.min(), X2.max())
+        for i, j in enumerate(np.unique(y_set)):
+            plt.scatter(X_set[y_set == j, 0], X_set[y_set == j, 1],
+                        c = ListedColormap(('red', 'green'))(i), label = j)
+        plt.title('SVM (Test set)')
+        plt.xlabel('Age')
+        plt.ylabel('Estimated Salary')
+        plt.legend()
+        plt.show()
 
 
 Output:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr2_out.JPG)
+For linear kernel:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out2_linear.JPG)
+
+For RBF kernel:
+
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out2_rdf.JPG)
+
 
 ## Task-3
 
