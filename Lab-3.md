@@ -72,7 +72,7 @@ Output:
 
 We can see the output executed and the tested and predicted values were same. So it means we got 100% correct prediction.
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out1_2.JPG)
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_1.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_new.JPG)
 
 We can wee that y_test and y_pred are same which means our model is working correctly.
 
