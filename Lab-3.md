@@ -280,7 +280,7 @@ The K in KNN is a hyperparameter that we must pick acc to the dataset. K is cont
 boundary.
 
 ## Limitations:
-- Many modules were imported here, but the programs can be done without importing modules too.
+- The datasets which we took are around 20-40 in number but in actual world we will have thousands / millions of data points which will need better optimized algorithms
 
 ## References: 
 - https://stackoverflow.com/
