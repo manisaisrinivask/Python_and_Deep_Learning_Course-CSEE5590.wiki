@@ -23,18 +23,56 @@ All of the code is commented for understanding.
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using 
 your imagination with Linear Discriminant Analysis.
 
-The dataset can be found     . There is a wine shop owner who classified customers into 2 segments. He has total 23 types of wines. He knows the composition of these wines too. He wants to know if a customer comes what can be recommended to him and also wants us to cluster them.
+The dataset can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Code/LDA/Wine.csv) . There is a wine shop owner who classified customers into 2 segments. He has total 23 types of wines. He knows the composition of these wines too. He wants to know if a customer comes what can be recommended to him and also wants us to cluster them.
 
 Here is the screenshot of the code:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr1_inp.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/inp1.JPG)
 
 Code Snippet:
+        # LDA
+        
+        # Importing the libraries
+        import numpy as np
+        import matplotlib.pyplot as plt
+        import pandas as pd
+        
+        # Importing the dataset
+        dataset = pd.read_csv('Wine.csv')
+        X = dataset.iloc[:, :3].values
+        y = dataset.iloc[:, 3].values
+        
+        # Splitting the dataset into the Training set and Test set
+        from sklearn.model_selection import train_test_split
+        X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.2, random_state = 0)
+        
+        # Feature Scaling
+        from sklearn.preprocessing import StandardScaler
+        sc = StandardScaler()
+        X_train = sc.fit_transform(X_train)
+        X_test = sc.transform(X_test)
+        
+        # Applying LDA
+        from sklearn.discriminant_analysis import LinearDiscriminantAnalysis as LDA
+        lda = LDA(n_components = 2)
+        X_train = lda.fit_transform(X_train, y_train)
+        X_test = lda.transform(X_test)
+        
+        # Fitting Logistic Regression to the Training set
+        from sklearn.linear_model import LogisticRegression
+        classifier = LogisticRegression(random_state = 0)
+        classifier.fit(X_train, y_train)
+        
+        # Predicting the Test set results
+        y_pred = classifier.predict(X_test)
+        
 
 
 Output:
 
-![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr1_out.JPG)
+We can see the output executed and the tested and predicted values were same. So it means we got 100% correct prediction.
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out1_2.JPG)
+![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab-3/Documentation/images/out_1.JPG)
 
 Difference between logistic regression and Linear Discriminant Analysis:
 
