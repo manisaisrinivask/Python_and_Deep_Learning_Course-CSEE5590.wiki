@@ -23,34 +23,14 @@ All of the code is commented for understanding.
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using 
 your imagination with Linear Discriminant Analysis.
 
+The dataset can be found     . There is a wine shop owner who classified customers into 2 segments. He has total 23 types of wines. He knows the composition of these wines too. He wants to know if a customer comes what can be recommended to him and also wants us to cluster them.
+
 Here is the screenshot of the code:
 
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/lab1/documentation/images/pr1_inp.JPG)
 
 Code Snippet:
 
-    import re
-    inp= raw_input("Input your password: ")
-    a = True
-    while a:
-        if (len(inp)<6 or len(inp)>16):
-            break
-        elif not re.search("[a-z]",inp):
-            break
-        elif not re.search("[0-9]",inp):
-            break
-        elif not re.search("[A-Z]",inp):
-            break
-        elif not re.search("[[$@!*]",inp):
-            break
-        else:
-            print "Valid Password"
-            a=False
-            break
-
-    if a:
-        print "Not a Valid Password"
-   
 
 Output:
 
@@ -58,6 +38,8 @@ Output:
 
 Difference between logistic regression and Linear Discriminant Analysis:
 
+From the n independent variables of dataset, LDA extracts p<=n new independent
+variables that separate the most the classes if dependent variables. LDA isa supervised model.
 While  LR  had no assumption  on  the  distribution  of  the  explanatory  data,  LDA  is  normally  distributed  explanatory  variables.  So, LDA has better  results  in  the  case  when  the  normality  assumptions  are fulfilled. But LA is suited for all other situations. 
 
 
