@@ -14,10 +14,16 @@ Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Lea
 - Python 3.6
 - Jupyter Notebook
 
+## Approaches/Methods
+
+First we take dataset and do feature scaling on it. Now we declare batch size and initialize place holders.
+Then we create linear regression variables and get the loss function.
+
 ## Dataset
 It identifies the risk that is associated with giving birth to the child who are low in weight. The model predicts whether a child is low weight or not by Boolean representation
 
 The data set can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/DL-lab1/Documentation/dataset.csv)
+
 
 
 Here are the screenshots of the code:
@@ -47,8 +53,9 @@ Cross Entropy Loss per Generation graph:
 Training and Test Set Accuracy graph:
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/DL-lab1/Documentation/out3.JPG)
 
+## Evaluation & Discussion
 
-By analyzing these two graphs we can say that the model performs better as we can observe there is a gradual decrease in loss over the generations and also the improvement in the accuracy of the model.
+By analysis we see that the model performs better as a gradual decrease in loss is observed and accuracy is also improved.
 
 
 ## References: https://stackoverflow.com/
