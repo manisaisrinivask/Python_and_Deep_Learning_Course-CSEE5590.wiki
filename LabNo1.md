@@ -58,5 +58,7 @@ Training and Test Set Accuracy graph:
 By analysis we see that the model performs better as a gradual decrease in loss is observed and accuracy is also improved.
 
 
-## References: https://stackoverflow.com/
+## References: 
+https://stackoverflow.com/
+https://www.tensorflow.org/
 
