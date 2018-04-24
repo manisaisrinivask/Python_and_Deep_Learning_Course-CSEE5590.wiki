@@ -20,15 +20,18 @@ Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Lea
 For Training It is expanded in the code
 
 For prediction of CNN:
--First,load trained model and parameters
--Next,load data for prediction
--Then,labels.json was saved during training, and it has to be loaded during prediction
--Finally,compute the predictions
+- First,load trained model and parameters
+- Next,load data for prediction
+- Then,labels.json was saved during training, and it has to be loaded during prediction
+- Finally,compute the predictions
 
 
 ## Dataset
 
 The data set can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/dl%20lab2/code/consumer_complaints.csv.zip)
+
+
+## Code 
 
 Here are the screenshots of the code:
 
@@ -38,13 +41,14 @@ Multiple classes have been used here like Debt collection, Credit reporting, Cus
 - First we load sentences, labels, and training parameters
 - Then we model hyper-parameters
 - We pass training parameters 
+
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/dl%20lab2/documentation/images/imp1.JPG)
 
--We pad each sentence to the same length and map each word to an id
+- We pad each sentence to the same length and map each word to an id
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/dl%20lab2/documentation/images/inp2.JPG)
 
--We split the original dataset into train and test sets
--We shuffle the train set and split the train set into train and dev sets
+- We split the original dataset into train and test sets
+- We shuffle the train set and split the train set into train and dev sets
 - We save the labels into labels.json since predict.py needs it
 ![](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/blob/master/dl%20lab2/documentation/images/inp3.JPG)
 
