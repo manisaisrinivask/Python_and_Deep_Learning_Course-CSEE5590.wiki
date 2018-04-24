@@ -17,7 +17,7 @@ Code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Lea
 
 ## Approaches/Methods
 
-For Training It is expanded in the code
+For Training: It is expanded in the code
 
 For prediction of CNN:
 - First,load trained model and parameters
