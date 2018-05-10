@@ -77,7 +77,7 @@ RNN output:
 Based on the observation, (that i took 2 epochs and imdb movie review data set) 
 - I found that LSTM performed best whith accuracy of 87.98% in the 2nd epoch among three. 
 - Next comes CNN
-- Rnn performed badly with accuracy of 56.72%
+- RNN performed badly with accuracy of 56.72%
 
 
 ## References: 
