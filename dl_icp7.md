@@ -3,7 +3,7 @@
                                                                              Class-id: 20
 
 ## Code
-the code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/icp-7/code)
+The code can be found [here](https://github.com/manisaisrinivask/Python_and_Deep_Learning_Course-CSEE5590/tree/master/icp-7/code)
 
 ## Cartpole Game without using DQN
 
